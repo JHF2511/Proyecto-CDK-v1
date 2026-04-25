@@ -1,0 +1,10 @@
+POST http://localhost:3000/api/comprobantes/consultar
+Content-Type: application/json
+
+{
+  "ruc": "20123456789",
+  "fecha": "2026-04-23",
+  "tipoDocumento": "01",
+  "serie": "F001",
+  "correlativo": "000123"
+}
